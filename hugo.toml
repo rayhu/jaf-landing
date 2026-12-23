@@ -1,6 +1,10 @@
 baseURL = "https://justiceaccessfoundation.org/"
 title   = "Justice Access Foundation"
 
+# The foundation has ceased operations: only the notice in content-closed/ is published.
+# The former site is kept, unpublished, in content/.
+disableKinds = ["taxonomy", "term", "section", "RSS"]
+
 [author]
   name = "Justice Access Foundation"
 
@@ -30,16 +34,16 @@ defaultContentLanguageInSubdir = false
     title        = "Justice Access Foundation"
     label = "English"
     weight       = 1
-    contentDir   = "content/en"
+    contentDir   = "content-closed/en"
 
   [languages.zh]
     title        = "美国司法可及基金会"
     label = "中文"
     weight       = 2
-    contentDir   = "content/zh"
+    contentDir   = "content-closed/zh"
 
   [languages.es]
     title        = "Justice Access Foundation"
     label = "Español"
     weight       = 3
-    contentDir   = "content/es"
+    contentDir   = "content-closed/es"

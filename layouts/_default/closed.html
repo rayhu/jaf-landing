@@ -1,0 +1,36 @@
+{{- /* Standalone "ceased operations" notice. Deliberately does not use baseof.html, so no
+       nav, footer, donate links or organization structured data are rendered. */ -}}
+<!DOCTYPE html>
+<html lang="{{ .Language.Lang }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ .Title }}</title>
+  <meta name="description" content="{{ .Description }}" />
+  <meta property="og:title" content="{{ .Title }}" />
+  <meta property="og:description" content="{{ .Description }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  {{ $brand := resources.Get "css/brand.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $brand.Permalink }}" integrity="{{ $brand.Data.Integrity }}" />
+  {{ $closed := resources.Get "css/closed.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $closed.Permalink }}" integrity="{{ $closed.Data.Integrity }}" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="{{ .Permalink }}" />
+  {{ range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
+  {{ end }}
+</head>
+<body>
+  <main class="closed">
+    <nav class="closed-langs" aria-label="Language">
+      {{ $currentLang := .Language.Lang }}
+      {{ range .AllTranslations }}
+      <a href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $currentLang }} aria-current="page"{{ end }}>{{ .Language.Label }}</a>
+      {{ end }}
+    </nav>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </main>
+</body>
+</html>
