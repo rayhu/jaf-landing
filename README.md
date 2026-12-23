@@ -1,7 +1,7 @@
 # Justice Access Foundation — Trilingual Website Content Package
 
 > **The foundation has ceased operations.** Only the notice in `content-closed/{en,es,zh}/_index.md` is published
-> (layout: `layouts/_default/closed.html`); `netlify.toml` redirects all former URLs to it. The former site's content
+> (layout: `layouts/_default/closed.html`); `netlify.toml` serves it at all former URLs. The former site's content
 > and layouts remain in the repo, unpublished. The rest of this file describes that former site.
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/cc7f9169-6603-4d9a-9238-0038b2b48ba0/deploy-status)](https://app.netlify.com/projects/justice-access-foundation/deploys)

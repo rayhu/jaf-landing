@@ -83,19 +83,20 @@
   status = 301
   force  = true
 
-# The foundation has ceased operations: every former URL (donate, contact, intake, ...) goes to
-# the notice in the same language. Not forced, so files that exist are still served.
+# The foundation has ceased operations: every former URL (donate, contact, intake, ...) shows
+# the notice in the same language. These are rewrites (200) because Netlify ignores redirects whose
+# target matches their own pattern. Not forced, so files that exist are still served.
 [[redirects]]
   from   = "/es/*"
-  to     = "/es/"
-  status = 302
+  to     = "/es/index.html"
+  status = 200
 
 [[redirects]]
   from   = "/zh/*"
-  to     = "/zh/"
-  status = 302
+  to     = "/zh/index.html"
+  status = 200
 
 [[redirects]]
   from   = "/*"
-  to     = "/"
-  status = 302
+  to     = "/index.html"
+  status = 200
