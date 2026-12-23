@@ -1,14 +1,10 @@
 ---
 title: "美国司法可及基金会已停止运营"
-description: "美国司法可及基金会（Justice Access Foundation）已停止运营，不再接受捐款或求助申请。"
+description: "美国司法可及基金会（Justice Access Foundation）已停止运营，不再受理求助申请。"
 layout: "closed"
 ---
 
 美国司法可及基金会（Justice Access Foundation）已停止运营。所有项目均已结束，本网站不再更新。
-
-## 请勿捐款
-
-我们不再接受任何形式的捐款，包括在线捐款、支票和遗产捐赠。如果您看到以本基金会名义募捐的页面或信息，请不要付款。
 
 ## 如果您需要法律帮助
 
@@ -19,4 +15,4 @@ layout: "closed"
 
 ## 其他问题
 
-如对过去的捐款或曾提交给我们的个人信息有疑问，请发邮件至 [hello@justiceaccessfoundation.org](mailto:hello@justiceaccessfoundation.org)。
+如对曾提交给我们的个人信息有疑问，请发邮件至 [hello@justiceaccessfoundation.org](mailto:hello@justiceaccessfoundation.org)。
