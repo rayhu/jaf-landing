@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+> **The foundation has ceased operations.** Only the notice in `content-closed/{en,es,zh}/_index.md` is published
+> (layout: `layouts/_default/closed.html`); `netlify.toml` redirects all former URLs to it. The former site's content
+> and layouts remain in the repo, unpublished. The rest of this file describes that former site.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Commands
